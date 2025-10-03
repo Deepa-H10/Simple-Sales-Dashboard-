@@ -1,0 +1,5 @@
+## 🔎 Example Insights
+- West Region had the highest sales in Q3.
+- Technology was the top-performing category.
+- Sales peaked in December.
+- South Region had consistent but lower sales.
